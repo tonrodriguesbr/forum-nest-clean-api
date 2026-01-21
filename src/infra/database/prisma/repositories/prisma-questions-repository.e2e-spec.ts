@@ -74,7 +74,7 @@ describe("Prisma Questions Repository (E2E)", () => {
     expect(JSON.parse(cached)).toEqual(
       expect.objectContaining({
         id: questionDetails?.questionId.toValue(),
-      })
+      }),
     );
   });
 
@@ -117,7 +117,7 @@ describe("Prisma Questions Repository (E2E)", () => {
     expect(JSON.parse(cached)).toEqual(
       expect.objectContaining({
         id: questionDetails?.questionId.toValue(),
-      })
+      }),
     );
   });
 
@@ -147,7 +147,7 @@ describe("Prisma Questions Repository (E2E)", () => {
 
     await cacheRepository.set(
       `question:${slug}:details`,
-      JSON.stringify({ empty: true })
+      JSON.stringify({ empty: true }),
     );
 
     await questionsRepository.save(question);
